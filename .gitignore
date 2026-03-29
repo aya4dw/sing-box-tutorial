@@ -1,0 +1,9 @@
+# 配置文件 (包含敏感信息)
+config.json
+
+# sing-box
+.sing-box/
+
+# 系统文件
+*.log
+*.tmp
